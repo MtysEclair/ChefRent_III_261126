@@ -42,6 +42,7 @@ A bemutatóhoz használj kitalált tesztadatokat.
 
    -- THE END --
 
-   KELLEMES ÜNNEPEKET
+   KELLEMES ÜNNEPEKET!
+
 
    by. MtysEclair
