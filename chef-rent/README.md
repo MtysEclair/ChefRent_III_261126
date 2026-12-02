@@ -39,3 +39,9 @@ A bemutatóhoz használj kitalált tesztadatokat.
    Oldalfrissítés után ellenőrizd a mentett napokat, díjat és státuszt.
 4. Állítsd a foglalást **Lemondva** állapotúra. Az **Összes** nézetben
    a sor továbbra is szerepel. A **Törlés** gomb megerősítés után eltávolítja.
+
+   -- THE END --
+
+   KELLEMES ÜNNEPEKET
+
+   by. MtysEclair
